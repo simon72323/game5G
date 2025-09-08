@@ -1,0 +1,42 @@
+{
+  "general": {
+    "designResolution": {
+      "width": 720,
+      "height": 1280,
+      "fitHeight": true,
+      "fitWidth": true
+    },
+    "renderPipeline": "fd8ec536-a354-4a17-9c74-4f3883c378c8"
+  },
+  "layer": [
+    {
+      "name": "UI_0",
+      "value": 1
+    },
+    {
+      "name": "UI_10",
+      "value": 1024
+    },
+    {
+      "name": "UI_5",
+      "value": 32
+    },
+    {
+      "name": "UI_15",
+      "value": 32768
+    }
+  ],
+  "__version__": "1.0.4",
+  "fbx": {
+    "legacyFbxImporter": {
+      "visible": true
+    },
+    "material": {
+      "smart": false
+    }
+  },
+  "custom_joint_texture_layouts": [],
+  "physics": {
+    "defaultMaterial": ""
+  }
+}
